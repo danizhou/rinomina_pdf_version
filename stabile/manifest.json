@@ -1,10 +1,10 @@
 {
   "canale": "stabile",
-  "versione": "0.2.5",
+  "versione": "0.2.6",
   "versione_minima": "0.2.1",
-  "pubblicata": "2026-11-26T10:11:02Z",
-  "url": "https://github.com/danizhou/rinomina_pdf_version/releases/download/v0.2.5/PDF-Archivist-Setup.exe",
-  "sha256": "7c00257066da09ba7e94a0c19cb2a5d6116ecd548361679d0d18814f5f04c566",
-  "dimensione": 127903094,
-  "note": "DRUG: ora si archivia anche il nuovo Report di screening del campione di urine (analisi e verbale insieme). Il nome dei DRUG-1 si legge meglio; un nome che va a capo finisce tra i file in errore invece di uscire tagliato."
+  "pubblicata": "2026-12-03T14:29:46Z",
+  "url": "https://github.com/danizhou/rinomina_pdf_version/releases/download/v0.2.6/PDF-Archivist-Setup.exe",
+  "sha256": "bad3a5cc431531b49ab6f72361b213834d1e0cc32c251e5444e0a5dd40b9860a",
+  "dimensione": 127906951,
+  "note": "Si archiviano anche il modello ERGO-4 e gli attestati di primo soccorso. Le scansioni storte vengono raddrizzate prima della lettura. La disinstallazione chiude prima l'app e aspetta che finisca il file in corso."
 }
