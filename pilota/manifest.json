@@ -1,10 +1,10 @@
 {
   "canale": "pilota",
-  "versione": "0.2.6",
+  "versione": "0.2.7",
   "versione_minima": "0.2.1",
-  "pubblicata": "2026-12-03T11:49:42Z",
-  "url": "https://github.com/danizhou/rinomina_pdf_version/releases/download/v0.2.6/PDF-Archivist-Setup.exe",
-  "sha256": "bad3a5cc431531b49ab6f72361b213834d1e0cc32c251e5444e0a5dd40b9860a",
-  "dimensione": 127906951,
-  "note": "Si archiviano anche il modello ERGO-4 e gli attestati di primo soccorso. Le scansioni storte vengono raddrizzate prima della lettura. La disinstallazione chiude prima l'app e aspetta che finisca il file in corso."
+  "pubblicata": "2026-12-04T17:28:36Z",
+  "url": "https://github.com/danizhou/rinomina_pdf_version/releases/download/v0.2.7/PDF-Archivist-Setup.exe",
+  "sha256": "d66cdb03b83d60c1e23b36ea555e66403a37ec6de6c24b95398eff8042d81400",
+  "dimensione": 127924443,
+  "note": "L'esame audiometrico MediMilano (AUDIO-3) si archivia nella cartella audio, anche stampato e scansionato: cognome e nome si leggono dai loro riquadri, anche di più parole e con gli accenti. Se la lettura non è sicura, il file va tra i file in errore. L'AUDIO-1 compilato a mano resta da rinominare a mano."
 }
